@@ -1,5 +1,3 @@
-# Automations
-
 ## Occupancy Motion Switches
 
 Link the on/off state of each physical motion sensor for a given floodlight group to each switch that is grouped inside of the floodlight group's occupancy sensor.
