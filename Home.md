@@ -20,4 +20,4 @@ This [Homebridge](https://homebridge.io/) plugin is for linking your smart light
 Install this plugin in Homebridge, then…
 
 1. [Configuration](/shaungrady/homebridge-security-floodlights/wiki/1.-Configuration)
-2. [Automations](/shaungrady/homebridge-security-floodlights/wiki/2.-Automation)
+2. [Automations](/shaungrady/homebridge-security-floodlights/wiki/2.-Automations)
